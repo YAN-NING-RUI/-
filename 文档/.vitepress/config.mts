@@ -81,10 +81,11 @@ export default defineConfig({
   title: '嵌入式软硬件笔记',
   description: '记录 STM32、底层固件、外设通信、硬件调试与嵌入式 Linux。',
   base: process.env.DOCS_BASE || '/',
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: `${process.env.DOCS_BASE || '/'}图片/站点图标.svg` }]],
   lastUpdated: true,
-  appearance: 'dark',
+  appearance: { storageKey: 'notes-reading-appearance' },
   rewrites: { '首页.md': 'index.md' },
-  markdown: { config: sectionUpdates },
+  markdown: { config: sectionUpdates, codeCopyButtonTitle: '复制代码' },
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
@@ -99,6 +100,8 @@ export default defineConfig({
     sidebarMenuLabel: '专题目录',
     returnToTopLabel: '返回顶部',
     darkModeSwitchLabel: '外观',
+    darkModeSwitchTitle: '切换为深色模式',
+    lightModeSwitchTitle: '切换为浅色模式',
     search: {
       provider: 'local',
       options: {

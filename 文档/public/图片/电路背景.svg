@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#708b9c" stroke-opacity=".13"/>
+    </pattern>
+    <pattern id="pins" width="25" height="16" patternUnits="userSpaceOnUse">
+      <path d="M10 0V16" stroke="#9bb1bc" stroke-width="9"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="640" fill="#435d6c"/>
+  <rect width="1600" height="640" fill="url(#grid)"/>
+  <g stroke="#99bdc8" stroke-width="3" opacity=".48">
+    <path d="M0 110H250L355 215H590M0 160H210L315 265H590M0 380H260L350 290H590M0 540H200L420 320H590"/>
+    <path d="M1600 100H1410L1260 250H1010M1600 180H1450L1325 305H1010M1600 460H1380L1240 320H1010M1600 540H1335L1180 385H1010"/>
+    <path d="M450 0V90L650 290M520 0V65L700 245M1190 0V100L980 310M1130 640V510L920 300M410 640V515L660 265"/>
+    <path d="M0 450H145L205 390H295M1600 350H1460L1400 410H1300"/>
+  </g>
+  <g fill="#b7d3d9" opacity=".7">
+    <circle cx="250" cy="110" r="6"/><circle cx="260" cy="380" r="6"/>
+    <circle cx="200" cy="540" r="6"/><circle cx="1410" cy="100" r="6"/>
+    <circle cx="1380" cy="460" r="6"/><circle cx="1130" cy="510" r="6"/>
+    <circle cx="450" cy="90" r="6"/><circle cx="295" cy="390" r="6"/>
+  </g>
+  <g transform="translate(850 305) rotate(-18)">
+    <rect x="-178" y="-161" width="356" height="16" fill="url(#pins)"/>
+    <rect x="-178" y="145" width="356" height="16" fill="url(#pins)"/>
+    <rect x="-178" y="-161" width="356" height="16" fill="url(#pins)" transform="rotate(90)"/>
+    <rect x="-178" y="145" width="356" height="16" fill="url(#pins)" transform="rotate(90)"/>
+    <rect x="-149" y="-149" width="298" height="298" rx="8" fill="#263d4c" stroke="#809aa8" stroke-width="3"/>
+    <rect x="-128" y="-128" width="256" height="256" rx="4" stroke="#76909f" stroke-opacity=".5"/>
+    <circle cx="-111" cy="-111" r="8" fill="#91a9b5"/>
+    <text x="0" y="-15" text-anchor="middle" fill="#b5c8d0" font-family="sans-serif" font-size="31" letter-spacing="5">STM32</text>
+    <text x="0" y="33" text-anchor="middle" fill="#d9e2e7" font-family="sans-serif" font-size="46" letter-spacing="4">H743</text>
+    <path d="M-65 62H65" stroke="#718f9f" stroke-width="2"/>
+  </g>
+  <g stroke="#9eb6c0" opacity=".4">
+    <rect x="120" y="230" width="110" height="50" rx="3"/>
+    <path d="M133 216V230M153 216V230M173 216V230M193 216V230M213 216V230M133 280V294M153 280V294M173 280V294M193 280V294M213 280V294" stroke-width="5"/>
+    <rect x="1280" y="420" width="100" height="45" rx="3"/>
+    <path d="M1293 408V420M1313 408V420M1333 408V420M1353 408V420M1373 408V420M1293 465V477M1313 465V477M1333 465V477M1353 465V477M1373 465V477" stroke-width="5"/>
+  </g>
+</svg>
