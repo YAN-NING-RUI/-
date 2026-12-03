@@ -6,6 +6,7 @@ const topics = [
   { name: '外设通信', detail: 'FDCAN 网关与 I²C 驱动', tone: 'mint' },
   { name: '实时系统', detail: '线程创建、任务调度与内存排查', tone: 'violet' },
   { name: '硬件设计', detail: '隔离采样、滤波与差分输出', tone: 'amber' },
+  { name: '嵌入式Linux', detail: 'C 语言构建、静态与动态链接、共享库排查', tone: 'linux' },
   { name: 'CAN网关项目实际遇到问题的笔记', detail: '复现现象、波形证据、排查过程与处理结果', tone: 'project' }
 ]
 
@@ -24,7 +25,7 @@ const catalog = withBase('/目录.html')
     <header class="notes-hero">
       <div class="notes-hero-copy">
         <h1 id="嵌入式软硬件笔记">嵌入式软硬件笔记</h1>
-        <p>从 Cortex-M7 的寄存器与内存，到外设通信、实时任务和板级采样。</p>
+        <p>记录 Cortex-M7、外设通信、实时系统、板级硬件与嵌入式 Linux。</p>
         <a class="notes-primary" :href="catalog">浏览文档目录 <span aria-hidden="true">↗</span></a>
       </div>
       <div class="board" aria-hidden="true">
@@ -225,6 +226,7 @@ const catalog = withBase('/目录.html')
 .topic-card[data-tone="mint"] { --tone: var(--notes-mint); }
 .topic-card[data-tone="violet"] { --tone: var(--notes-violet); }
 .topic-card[data-tone="amber"] { --tone: var(--notes-amber); }
+.topic-card[data-tone="linux"] { grid-column: 1 / -1; }
 .topic-card[data-tone="project"] {
   --tone: var(--notes-mint);
   grid-column: 1 / -1;

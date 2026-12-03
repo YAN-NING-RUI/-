@@ -58,6 +58,15 @@ const topics = [
     ]
   },
   {
+    text: '嵌入式Linux',
+    collapsed: false,
+    items: [
+      { text: 'C 语言头文件与构建流程', link: '/嵌入式Linux/C语言头文件与构建流程' },
+      { text: '静态链接与动态链接', link: '/嵌入式Linux/静态链接与动态链接' },
+      { text: '共享库路径与二进制排查', link: '/嵌入式Linux/共享库路径与二进制排查' }
+    ]
+  },
+  {
     text: 'CAN网关项目实际遇到问题的笔记',
     collapsed: false,
     items: [
@@ -70,7 +79,7 @@ const topics = [
 export default defineConfig({
   lang: 'zh-CN',
   title: '嵌入式软硬件笔记',
-  description: '记录 STM32、底层固件、外设通信和硬件调试。',
+  description: '记录 STM32、底层固件、外设通信、硬件调试与嵌入式 Linux。',
   base: process.env.DOCS_BASE || '/',
   lastUpdated: true,
   appearance: 'dark',
